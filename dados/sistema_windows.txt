@@ -1,0 +1,17 @@
+
+
+Name                      : AMD Ryzen 7 2700 Eight-Core Processor          
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+
+
+
+
+
+Caption     : Microsoft Windows 11 Home
+Version     : 10.0.26300
+BuildNumber : 26300
+
+
+
+GUID do Esquema de Energia: 5a847b91-ce3f-4c8a-9d19-882d2b365ef7  (Desempenho M ximo)

@@ -1,0 +1,12 @@
+data: 2026-11-27T13:19:53+00:00
+Linux ubuntu 6.14.0-27-generic #27~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Jul 22 17:38:49 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               16
+Model name:                           AMD Ryzen 7 2700 Eight-Core Processor
+Thread(s) per core:                   2
+Core(s) per socket:                   8
+CPU(s) scaling MHz:                   74%
+CPU max MHz:                          3200.0000
+CPU min MHz:                          1550.0000
+gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+governor: schedutil
+ns_por_iter: 1.9608

@@ -1,0 +1,25 @@
+== test_ops: camada platform_thread (linux) ==
+1. pt_thread_create / pt_thread_join
+  [ OK ] criar 4 threads
+  [ OK ] join devolve o retorno de cada thread
+2. pt_cpu_count / pt_thread_yield
+     CPUs logicas = 16, SO = linux
+  [ OK ] pt_cpu_count >= 1
+  [ OK ] pt_thread_yield 1000x sem travar
+3. pt_now_ns / pt_process_cpu_ns
+  [ OK ] pt_now_ns nunca volta no tempo (100k leituras)
+     200 ms de laco ativo -> tempo de CPU / tempo real = 1.00
+  [ OK ] pt_process_cpu_ns acompanha o laco ativo
+4. pt_mutex_init / lock / unlock / destroy
+     contador = 1000000 (esperado 1000000), violacoes = 0
+  [ OK ] contador exato
+  [ OK ] nunca duas threads na secao critica
+5. pt_spin_init / lock / unlock / destroy
+     contador = 1000000 (esperado 1000000), violacoes = 0
+  [ OK ] contador exato
+  [ OK ] nunca duas threads na secao critica
+6. Demonstracao: lock ingenuo do slide (teste e set separados)
+     contador = 664084 (esperado 1000000), violacoes = 561964
+     -> falhou como esperado: sem TSL atomico nao ha exclusao mutua
+
+Resultado: TUDO OK (0 falha(s))

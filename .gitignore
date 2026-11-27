@@ -1,0 +1,5 @@
+code/bench_lock
+code/test_ops
+code/*.exe
+code/*.obj
+__pycache__/
