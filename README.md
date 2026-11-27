@@ -16,6 +16,7 @@ Uma camada de abstração de threads (`platform_thread`) com uma API única sobr
 
 ```
 README.md
+video/          vídeo da apresentação
 code/           camada platform_thread, spinlock, benchmark e testes
   platform_thread.h          API única (pt_*)
   platform_thread_posix.c    backend pthreads (Linux/FreeBSD)
